@@ -1,4 +1,4 @@
-pXipeline {
+pipeline {
     agent any
 
     environment {
